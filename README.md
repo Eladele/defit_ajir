@@ -110,10 +110,39 @@ src/
 - Contrastes respectant les normes WCAG AA
 - Support du mode réduit de mouvement
 
-## 🏆 Déploiement
+## 🏆 Déploiement sur Vercel
 
-Le projet peut être déployé sur :
-- Vercel
+### Déploiement en un clic
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Eladele/defit_ajir)
+
+### Déploiement manuel
+
+1. **Pousser le code sur GitHub** :
+   ```bash
+   git add .
+   git commit -m "Configuration pour Vercel"
+   git push origin main
+   ```
+
+2. **Connecter à Vercel** :
+   - Allez sur [vercel.com](https://vercel.com)
+   - Cliquez sur "Add New Project"
+   - Importez votre repository GitHub `Eladele/defit_ajir`
+
+3. **Configuration automatique** :
+   - Vercel détecte automatiquement Vite
+   - Build Command: `npm run build`
+   - Output Directory: `dist`
+   - Install Command: `npm install`
+
+4. **Déployer** :
+   - Cliquez sur "Deploy"
+   - Votre site sera disponible en quelques minutes !
+
+### Autres plateformes
+
+Le projet peut également être déployé sur :
 - Netlify
 - GitHub Pages
 - Tout service supportant les sites statiques
@@ -122,6 +151,11 @@ Le projet peut être déployé sur :
 npm run build
 # Le dossier 'dist' contient les fichiers prêts pour le déploiement
 ```
+
+### 🔗 Lien de l'application déployée
+
+> [!NOTE]
+> Une fois déployé, ajoutez ici le lien : https://votre-projet.vercel.app
 
 ## 👥 Équipe
 
