@@ -1,0 +1,233 @@
+.gamification-panel {
+  background: #f8fafc;
+  color: var(--text-dark);
+  padding: 80px 20px;
+}
+
+.gamification-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.subsection-title {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  font-weight: 800;
+  color: var(--text-dark);
+  letter-spacing: -0.02em;
+}
+
+/* Badges Section */
+.badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 25px;
+}
+
+.badge-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--border-radius);
+  padding: 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.badge-card.earned {
+  background: white;
+  border-color: #fbbf24;
+  box-shadow: 0 10px 25px -5px rgba(251, 191, 36, 0.15);
+}
+
+.badge-card.locked {
+  opacity: 0.6;
+  background: #f1f5f9;
+  box-shadow: none;
+}
+
+.badge-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  transition: all 0.3s ease;
+  background: #f8fafc;
+}
+
+.badge-card.earned .badge-icon {
+  animation: pulse 2s infinite;
+  background: #fffbeb;
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.4);
+  }
+
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(251, 191, 36, 0);
+  }
+}
+
+.badge-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+.badge-description {
+  font-size: 0.9rem;
+  color: var(--text-gray);
+  line-height: 1.4;
+}
+
+.badge-checkmark {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 24px;
+  height: 24px;
+  background: #10b981;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 5px rgba(16, 185, 129, 0.3);
+}
+
+/* Leaderboard Section */
+.leaderboard {
+  background: white;
+  border-radius: var(--border-radius);
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.leaderboard-item {
+  display: grid;
+  grid-template-columns: 50px 1fr auto auto;
+  gap: 15px;
+  align-items: center;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.leaderboard-item:hover {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+.leaderboard-item.current-user {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  font-weight: 700;
+}
+
+.rank {
+  font-size: 1.2rem;
+  text-align: center;
+  font-weight: 700;
+  color: var(--text-gray);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f1f5f9;
+}
+
+.leaderboard-item:nth-child(1) .rank {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.leaderboard-item:nth-child(2) .rank {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.leaderboard-item:nth-child(3) .rank {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.username {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.user-level {
+  color: #d97706;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: #fffbeb;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.user-points {
+  color: #10b981;
+  font-weight: 700;
+}
+
+.motivation-message {
+  margin-top: 30px;
+  padding: 20px;
+  background: linear-gradient(135deg, #ecfdf5, #eff6ff);
+  border-radius: var(--border-radius);
+  text-align: center;
+  border: 1px solid #d1fae5;
+}
+
+.motivation-message p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  color: #059669;
+}
+
+@media (max-width: 968px) {
+  .gamification-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .badges-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+
+  .leaderboard-item {
+    grid-template-columns: 40px 1fr;
+    gap: 10px;
+  }
+
+  .user-level,
+  .user-points {
+    grid-column: 2;
+    font-size: 0.85rem;
+    justify-self: start;
+  }
+}
