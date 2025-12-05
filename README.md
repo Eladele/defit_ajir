@@ -2,6 +2,22 @@
 
 Une plateforme web interactive et engageante créée pour le défi **"Oh les beaux boutons"** de la Nuit de l'Info 2025, proposé par AJIR - INSA Rouen Normandie.
 
+## 📖 Présentation du Projet
+
+**Defit Ajir** est une application web innovante qui transforme l'engagement social en expérience ludique. Notre objectif est de motiver les utilisateurs à passer à l'action grâce à une interface captivante et un système de gamification complet.
+
+### 🎯 Concept
+
+L'application combine :
+- **Design Premium** : Interface moderne avec animations fluides et effets visuels soignés
+- **Gamification Complète** : Système de points, niveaux, et badges pour encourager l'engagement
+- **Accessibilité Maximale** : Conforme aux normes WCAG pour une utilisation par tous
+- **UX Optimale** : Experience utilisateur pensée pour minimiser les frictions
+
+### 💡 Objectif
+
+Créer une plateforme où les utilisateurs sont naturellement incités à s'engager dans des actions positives, tout en vivant une expérience web moderne et agréable. Le système de récompenses et la progression visuelle rendent chaque action gratifiante.
+
 ## 🎨 Caractéristiques principales
 
 ### ✨ Expérience Utilisateur (UX)
@@ -61,6 +77,100 @@ npm run build
 # Prévisualiser le build
 npm run preview
 ```
+
+## 📱 Guide d'Utilisation de l'Application
+
+### Pour les Utilisateurs Finaux
+
+#### 1️⃣ Page d'Accueil (Hero Section)
+- **Découverte** : Vous arrivez sur une page d'accueil accueillante avec un titre engageant
+- **Appels à l'Action** : Deux boutons principaux vous invitent à commencer votre parcours :
+  - **"Commencer maintenant"** : Lance votre progression
+  - **"En savoir plus"** : Donne plus d'informations sur la plateforme
+
+#### 2️⃣ Suivi de Progression (Progress Tracker)
+- **Visualisation** : Une barre de progression colorée affiche votre avancement
+- **Informations en Temps Réel** :
+  - 🎯 **Points totaux** : Cumul de vos points gagnés
+  - ⭐ **Niveau actuel** : Votre niveau (monte tous les 100 points)
+  - 🏆 **Badges débloqués** : Nombre de badges obtenus
+
+#### 3️⃣ Cartes d'Actions (Action Cards)
+
+Quatre actions sont disponibles, chacune offrant des points :
+
+| Action | Points | Description |
+|--------|--------|-------------|
+| 💰 **Faire un Don** | 50 pts | Soutenez financièrement la cause |
+| 📢 **Partager** | 20 pts | Partagez sur vos réseaux sociaux |
+| 👥 **Rejoindre** | 30 pts | Rejoignez la communauté |
+| ✍️ **Signer** | 40 pts | Signez la pétition |
+
+**Comment utiliser :**
+1. Cliquez sur le bouton d'une action
+2. Une animation de validation apparaît instantanément
+3. Vos points sont ajoutés automatiquement
+4. La carte devient marquée comme "Complétée" ✓
+5. Vous ne pouvez compléter chaque action qu'une seule fois
+
+#### 4️⃣ Panneau de Gamification
+
+**Badges à Débloquer :**
+- 🥉 **Débutant** : Complétez 3 actions
+- 🥈 **Actif** : Complétez 5 actions  
+- 🥇 **Champion** : Atteignez 200 points
+
+**Tableau des Leaders :**
+- Comparez votre position avec d'autres utilisateurs
+- Visualisez les meilleurs scores
+- Motivez-vous à grimper dans le classement!
+
+#### 5️⃣ Feedback Visuel
+
+- ✨ **Animations fluides** : Chaque interaction est accompagnée d'animations élégantes
+- 🎨 **Changements de couleur** : Les éléments changent de couleur selon votre progression
+- 🔔 **Messages de récompense** : Notifications lors du déblocage de badges
+- 📊 **Mise à jour en temps réel** : Tous les compteurs se mettent à jour instantanément
+
+### Pour les Développeurs
+
+#### Personnalisation des Actions
+
+Modifiez le fichier `src/components/ActionCards.jsx` pour :
+- Ajouter de nouvelles actions
+- Changer les valeurs de points
+- Personnaliser les icônes et couleurs
+
+#### Système de Points
+
+La logique se trouve dans `src/App.jsx` :
+```javascript
+// Fonction d'ajout de points
+const addPoints = (points, actionId) => {
+  // Calcul du niveau : 100 points = 1 niveau
+  const newLevel = Math.floor(newPoints / 100) + 1
+}
+```
+
+#### Badges
+
+Critères de déblocage configurables dans `src/App.jsx` :
+- Nombre d'actions pour chaque badge
+- Points requis pour le badge "Champion"
+
+### 💡 Conseils d'Utilisation
+
+> [!TIP]
+> **Pour maximiser votre score :**
+> 1. Commencez par l'action "Faire un Don" (50 points)
+> 2. Enchaînez avec "Signer la pétition" (40 points)
+> 3. Complétez toutes les actions pour débloquer tous les badges
+
+> [!NOTE]
+> **Accessibilité :**
+> - Naviguez au clavier avec **Tab** et validez avec **Entrée**
+> - Les lecteurs d'écran sont pleinement supportés
+> - Le mode à mouvements réduits est disponible dans vos paramètres système
 
 ## 🌐 Structure du projet
 
